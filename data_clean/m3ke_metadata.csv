@@ -1,0 +1,72 @@
+﻿file_name,task_name,subject_cluster,subject_name,education_level,difficulty,num_questions
+Advanced Mathematics-Natural Sciences-College.jsonl,Advanced Mathematics-Natural Sciences-College,Natural Sciences,Advanced Mathematics,College,4,100
+Ancient Chinese Language-Other-Other.jsonl,Ancient Chinese Language-Other-Other,Others,Ancient Chinese Language,Other,4,276
+Animal Physiology-Natural Sciences-College.jsonl,Animal Physiology-Natural Sciences-College,Natural Sciences,Animal Physiology,College,4,298
+Anthropotomy-Natural Sciences-College.jsonl,Anthropotomy-Natural Sciences-College,Natural Sciences,Anthropotomy,College,4,347
+Basic Principle of Marxism-Social Sciences-College.jsonl,Basic Principle of Marxism-Social Sciences-College,Social Sciences,Basic Principle of Marxism,College,4,295
+Biochemistry and Pathology-Natural Sciences-College.jsonl,Biochemistry and Pathology-Natural Sciences-College,Natural Sciences,Biochemistry and Pathology,College,4,312
+Biochemistry-Natural Sciences-College.jsonl,Biochemistry-Natural Sciences-College,Natural Sciences,Biochemistry,College,4,300
+Biology-Natural Sciences-High school.jsonl,Biology-Natural Sciences-High school,Natural Sciences,Biology,High school,3,300
+Biology-Natural Sciences-Junior high school.jsonl,Biology-Natural Sciences-Junior high school,Natural Sciences,Biology,Junior high school,2,298
+Chemistry-Natural Sciences-High school.jsonl,Chemistry-Natural Sciences-High school,Natural Sciences,Chemistry,High school,3,302
+Chemistry-Natural Sciences-Junior high school.jsonl,Chemistry-Natural Sciences-Junior high school,Natural Sciences,Chemistry,Junior high school,2,299
+Chinese Civil Service Examination-Other-Other.jsonl,Chinese Civil Service Examination-Other-Other,Others,Chinese Civil Service Examination,Other,4,305
+Chinese Constitutional Law-Social Sciences-College.jsonl,Chinese Constitutional Law-Social Sciences-College,Social Sciences,Chinese Constitutional Law,College,4,374
+Chinese Medicine-Other-Other.jsonl,Chinese Medicine-Other-Other,Others,Chinese Medicine,Other,4,301
+Chinese-Arts & Humanities-High school.jsonl,Chinese-Arts & Humanities-High school,Arts & Humanities,Chinese,High school,3,299
+Chinese-Arts & Humanities-Junior high school.jsonl,Chinese-Arts & Humanities-Junior high school,Arts & Humanities,Chinese,Junior high school,2,291
+Chinese-Arts & Humanities-Primary school.jsonl,Chinese-Arts & Humanities-Primary school,Arts & Humanities,Chinese,Primary school,1,382
+Civil Law-Social Sciences-College.jsonl,Civil Law-Social Sciences-College,Social Sciences,Civil Law,College,4,292
+Computer Fundamentals-Natural Sciences-Other.jsonl,Computer Fundamentals-Natural Sciences-Other,Natural Sciences,Computer Fundamentals,Other,4,209
+Computer Networks-Natural Sciences-College.jsonl,Computer Networks-Natural Sciences-College,Natural Sciences,Computer Networks,College,4,347
+Computer Programming Language-Natural Sciences-Other.jsonl,Computer Programming Language-Natural Sciences-Other,Natural Sciences,Computer Programming Language,Other,4,236
+Criminal Jurisprudence-Social Sciences-College.jsonl,Criminal Jurisprudence-Social Sciences-College,Social Sciences,Criminal Jurisprudence,College,4,294
+Current Affairs and Politics-Social Sciences-College.jsonl,Current Affairs and Politics-Social Sciences-College,Social Sciences,Current Affairs and Politics,College,4,190
+Dance-Arts & Humanities-Other.jsonl,Dance-Arts & Humanities-Other,Arts & Humanities,Dance,Other,4,300
+Data Structures-Natural Sciences-College.jsonl,Data Structures-Natural Sciences-College,Natural Sciences,Data Structures,College,4,291
+Developmental and Educational Psychology-Social Sciences-College.jsonl,Developmental and Educational Psychology-Social Sciences-College,Social Sciences,Developmental and Educational Psychology,College,4,299
+Economics-Other-College.jsonl,Economics-Other-College,Others,Economics,College,4,425
+Educational Research Methods-Social Sciences-College.jsonl,Educational Research Methods-Social Sciences-College,Social Sciences,Educational Research Methods,College,4,305
+Experimental Psychology-Social Sciences-College.jsonl,Experimental Psychology-Social Sciences-College,Social Sciences,Experimental Psychology,College,4,291
+Film-Arts & Humanities-Other.jsonl,Film-Arts & Humanities-Other,Arts & Humanities,Film,Other,4,300
+Fine Arts-Arts & Humanities-Other.jsonl,Fine Arts-Arts & Humanities-Other,Arts & Humanities,Fine Arts,Other,4,190
+Geography-Natural Sciences-High school.jsonl,Geography-Natural Sciences-High school,Natural Sciences,Geography,High school,3,101
+Geography-Natural Sciences-Junior high school.jsonl,Geography-Natural Sciences-Junior high school,Natural Sciences,Geography,Junior high school,2,300
+History Foundation-Arts & Humanities-College.jsonl,History Foundation-Arts & Humanities-College,Arts & Humanities,History Foundation,College,4,329
+History of Chinese Education-Social Sciences-College.jsonl,History of Chinese Education-Social Sciences-College,Social Sciences,History of Chinese Education,College,4,299
+History of Foreign Education-Social Sciences-College.jsonl,History of Foreign Education-Social Sciences-College,Social Sciences,History of Foreign Education,College,4,300
+History of the Chinese Legal System-Social Sciences-College.jsonl,History of the Chinese Legal System-Social Sciences-College,Social Sciences,History of the Chinese Legal System,College,4,300
+History-Arts & Humanities-High school.jsonl,History-Arts & Humanities-High school,Arts & Humanities,History,High school,3,352
+History-Arts & Humanities-Junior high school.jsonl,History-Arts & Humanities-Junior high school,Arts & Humanities,History,Junior high school,2,278
+Humanistic Medicine-Natural Sciences-College.jsonl,Humanistic Medicine-Natural Sciences-College,Natural Sciences,Humanistic Medicine,College,4,300
+Immunology-Natural Sciences-College.jsonl,Immunology-Natural Sciences-College,Natural Sciences,Immunology,College,4,304
+Internal Medicine-Natural Sciences-College.jsonl,Internal Medicine-Natural Sciences-College,Natural Sciences,Internal Medicine,College,4,300
+Introduction to Mao Tsetung Thoughts-Social Sciences-College.jsonl,Introduction to Mao Tsetung Thoughts-Social Sciences-College,Social Sciences,Introduction to Mao Tsetung Thoughts,College,4,293
+Introduction to Psychology-Social Sciences-College.jsonl,Introduction to Psychology-Social Sciences-College,Social Sciences,Introduction to Psychology,College,4,302
+Jurisprudence-Social Sciences-College.jsonl,Jurisprudence-Social Sciences-College,Social Sciences,Jurisprudence,College,4,337
+Linear Algebra-Natural Sciences-College.jsonl,Linear Algebra-Natural Sciences-College,Natural Sciences,Linear Algebra,College,4,101
+Management-Other-College.jsonl,Management-Other-College,Others,Management,College,4,389
+Math-Natural Sciences-High school.jsonl,Math-Natural Sciences-High school,Natural Sciences,Math,High school,3,297
+Math-Natural Sciences-Junior high school.jsonl,Math-Natural Sciences-Junior high school,Natural Sciences,Math,Junior high school,2,100
+Math-Natural Sciences-Primary school.jsonl,Math-Natural Sciences-Primary school,Natural Sciences,Math,Primary school,1,299
+Modern History-Arts & Humanities-College.jsonl,Modern History-Arts & Humanities-College,Arts & Humanities,Modern History,College,4,297
+Modern World History-Arts & Humanities-College.jsonl,Modern World History-Arts & Humanities-College,Arts & Humanities,Modern World History,College,4,294
+Moral Cultivation-Social Sciences-College.jsonl,Moral Cultivation-Social Sciences-College,Social Sciences,Moral Cultivation,College,4,299
+Music-Arts & Humanities-Other.jsonl,Music-Arts & Humanities-Other,Arts & Humanities,Music,Other,4,300
+Novels-Other-Other.jsonl,Novels-Other-Other,Others,Novels,Other,4,301
+Operating Systems-Natural Sciences-College.jsonl,Operating Systems-Natural Sciences-College,Natural Sciences,Operating Systems,College,4,316
+Outline of Chinese Modern History-Social Sciences-College.jsonl,Outline of Chinese Modern History-Social Sciences-College,Social Sciences,Outline of Chinese Modern History,College,4,293
+Pharmacology-Natural Sciences-College.jsonl,Pharmacology-Natural Sciences-College,Natural Sciences,Pharmacology,College,4,302
+Physics-Natural Sciences-High schoo.jsonl,Physics-Natural Sciences-High schoo,Natural Sciences,Physics,High schoo,4,102
+Physics-Natural Sciences-Junior high school.jsonl,Physics-Natural Sciences-Junior high school,Natural Sciences,Physics,Junior high school,2,299
+Physiology-Natural Sciences-College.jsonl,Physiology-Natural Sciences-College,Natural Sciences,Physiology,College,4,311
+Politics-Social Sciences-High school.jsonl,Politics-Social Sciences-High school,Social Sciences,Politics,High school,3,308
+Politics-Social Sciences-Junior high school.jsonl,Politics-Social Sciences-Junior high school,Social Sciences,Politics,Junior high school,2,302
+Principles of Computer Composition-Natural Sciences-College.jsonl,Principles of Computer Composition-Natural Sciences-College,Natural Sciences,Principles of Computer Composition,College,4,304
+Principles of Pedagogy-Social Sciences-College.jsonl,Principles of Pedagogy-Social Sciences-College,Social Sciences,Principles of Pedagogy,College,4,299
+Probability Theory-Natural Sciences-College.jsonl,Probability Theory-Natural Sciences-College,Natural Sciences,Probability Theory,College,4,153
+Psychology of Teaching-Social Sciences-College.jsonl,Psychology of Teaching-Social Sciences-College,Social Sciences,Psychology of Teaching,College,4,254
+Religion-Other-Other.jsonl,Religion-Other-Other,Others,Religion,Other,4,129
+Sociology-Social Sciences-College.jsonl,Sociology-Social Sciences-College,Social Sciences,Sociology,College,4,296
+Stomatology-Natural Sciences-College.jsonl,Stomatology-Natural Sciences-College,Natural Sciences,Stomatology,College,4,334
+Surgical Sciences-Natural Sciences-College.jsonl,Surgical Sciences-Natural Sciences-College,Natural Sciences,Surgical Sciences,College,4,300

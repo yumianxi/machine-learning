@@ -1,0 +1,72 @@
+﻿file_name,task_name,subject_cluster,subject_name,education_level,difficulty,num_questions
+Advanced Mathematics-Natural Sciences-College.jsonl,Advanced Mathematics-Natural Sciences-College,自然科学,高等数学,College,较难,100
+Ancient Chinese Language-Other-Other.jsonl,Ancient Chinese Language-Other-Other,其他,古代汉语,Other,较难,276
+Animal Physiology-Natural Sciences-College.jsonl,Animal Physiology-Natural Sciences-College,自然科学,动物生理学,College,较难,298
+Anthropotomy-Natural Sciences-College.jsonl,Anthropotomy-Natural Sciences-College,自然科学,人体解剖学,College,较难,347
+Basic Principle of Marxism-Social Sciences-College.jsonl,Basic Principle of Marxism-Social Sciences-College,社会科学,马克思主义基本原理,College,较难,295
+Biochemistry and Pathology-Natural Sciences-College.jsonl,Biochemistry and Pathology-Natural Sciences-College,自然科学,生物化学与病理学,College,较难,312
+Biochemistry-Natural Sciences-College.jsonl,Biochemistry-Natural Sciences-College,自然科学,生物化学,College,较难,300
+Biology-Natural Sciences-High school.jsonl,Biology-Natural Sciences-High school,自然科学,生物学,High school,中等,300
+Biology-Natural Sciences-Junior high school.jsonl,Biology-Natural Sciences-Junior high school,自然科学,生物学,Junior high school,较易,298
+Chemistry-Natural Sciences-High school.jsonl,Chemistry-Natural Sciences-High school,自然科学,化学,High school,中等,302
+Chemistry-Natural Sciences-Junior high school.jsonl,Chemistry-Natural Sciences-Junior high school,自然科学,化学,Junior high school,较易,299
+Chinese Civil Service Examination-Other-Other.jsonl,Chinese Civil Service Examination-Other-Other,其他,中国公务员考试,Other,较难,305
+Chinese Constitutional Law-Social Sciences-College.jsonl,Chinese Constitutional Law-Social Sciences-College,社会科学,中国宪法,College,较难,374
+Chinese Medicine-Other-Other.jsonl,Chinese Medicine-Other-Other,其他,中医学,Other,较难,301
+Chinese-Arts & Humanities-High school.jsonl,Chinese-Arts & Humanities-High school,人文艺术,语文,High school,中等,299
+Chinese-Arts & Humanities-Junior high school.jsonl,Chinese-Arts & Humanities-Junior high school,人文艺术,语文,Junior high school,较易,291
+Chinese-Arts & Humanities-Primary school.jsonl,Chinese-Arts & Humanities-Primary school,人文艺术,语文,Primary school,简单,382
+Civil Law-Social Sciences-College.jsonl,Civil Law-Social Sciences-College,社会科学,民法,College,较难,292
+Computer Fundamentals-Natural Sciences-Other.jsonl,Computer Fundamentals-Natural Sciences-Other,自然科学,计算机基础,Other,较难,209
+Computer Networks-Natural Sciences-College.jsonl,Computer Networks-Natural Sciences-College,自然科学,计算机网络,College,较难,347
+Computer Programming Language-Natural Sciences-Other.jsonl,Computer Programming Language-Natural Sciences-Other,自然科学,计算机编程语言,Other,较难,236
+Criminal Jurisprudence-Social Sciences-College.jsonl,Criminal Jurisprudence-Social Sciences-College,社会科学,刑法学,College,较难,294
+Current Affairs and Politics-Social Sciences-College.jsonl,Current Affairs and Politics-Social Sciences-College,社会科学,时事政治,College,较难,190
+Dance-Arts & Humanities-Other.jsonl,Dance-Arts & Humanities-Other,人文艺术,Dance,Other,较难,300
+Data Structures-Natural Sciences-College.jsonl,Data Structures-Natural Sciences-College,自然科学,数据结构,College,较难,291
+Developmental and Educational Psychology-Social Sciences-College.jsonl,Developmental and Educational Psychology-Social Sciences-College,社会科学,发展与教育心理学,College,较难,299
+Economics-Other-College.jsonl,Economics-Other-College,其他,经济学,College,较难,425
+Educational Research Methods-Social Sciences-College.jsonl,Educational Research Methods-Social Sciences-College,社会科学,教育研究方法,College,较难,305
+Experimental Psychology-Social Sciences-College.jsonl,Experimental Psychology-Social Sciences-College,社会科学,实验心理学,College,较难,291
+Film-Arts & Humanities-Other.jsonl,Film-Arts & Humanities-Other,人文艺术,电影学,Other,较难,300
+Fine Arts-Arts & Humanities-Other.jsonl,Fine Arts-Arts & Humanities-Other,人文艺术,美术,Other,较难,190
+Geography-Natural Sciences-High school.jsonl,Geography-Natural Sciences-High school,自然科学,地理,High school,中等,101
+Geography-Natural Sciences-Junior high school.jsonl,Geography-Natural Sciences-Junior high school,自然科学,地理,Junior high school,较易,300
+History Foundation-Arts & Humanities-College.jsonl,History Foundation-Arts & Humanities-College,人文艺术,历史基础,College,较难,329
+History of Chinese Education-Social Sciences-College.jsonl,History of Chinese Education-Social Sciences-College,社会科学,中国教育史,College,较难,299
+History of Foreign Education-Social Sciences-College.jsonl,History of Foreign Education-Social Sciences-College,社会科学,外国教育史,College,较难,300
+History of the Chinese Legal System-Social Sciences-College.jsonl,History of the Chinese Legal System-Social Sciences-College,社会科学,中国法制史,College,较难,300
+History-Arts & Humanities-High school.jsonl,History-Arts & Humanities-High school,人文艺术,历史,High school,中等,352
+History-Arts & Humanities-Junior high school.jsonl,History-Arts & Humanities-Junior high school,人文艺术,历史,Junior high school,较易,278
+Humanistic Medicine-Natural Sciences-College.jsonl,Humanistic Medicine-Natural Sciences-College,自然科学,人文医学,College,较难,300
+Immunology-Natural Sciences-College.jsonl,Immunology-Natural Sciences-College,自然科学,免疫学,College,较难,304
+Internal Medicine-Natural Sciences-College.jsonl,Internal Medicine-Natural Sciences-College,自然科学,内科学,College,较难,300
+Introduction to Mao Tsetung Thoughts-Social Sciences-College.jsonl,Introduction to Mao Tsetung Thoughts-Social Sciences-College,社会科学,毛泽东思想概论,College,较难,293
+Introduction to Psychology-Social Sciences-College.jsonl,Introduction to Psychology-Social Sciences-College,社会科学,心理学导论,College,较难,302
+Jurisprudence-Social Sciences-College.jsonl,Jurisprudence-Social Sciences-College,社会科学,法理学,College,较难,337
+Linear Algebra-Natural Sciences-College.jsonl,Linear Algebra-Natural Sciences-College,自然科学,线性代数,College,较难,101
+Management-Other-College.jsonl,Management-Other-College,其他,管理学,College,较难,389
+Math-Natural Sciences-High school.jsonl,Math-Natural Sciences-High school,自然科学,数学,High school,中等,297
+Math-Natural Sciences-Junior high school.jsonl,Math-Natural Sciences-Junior high school,自然科学,数学,Junior high school,较易,100
+Math-Natural Sciences-Primary school.jsonl,Math-Natural Sciences-Primary school,自然科学,数学,Primary school,简单,299
+Modern History-Arts & Humanities-College.jsonl,Modern History-Arts & Humanities-College,人文艺术,近代史,College,较难,297
+Modern World History-Arts & Humanities-College.jsonl,Modern World History-Arts & Humanities-College,人文艺术,世界近代史,College,较难,294
+Moral Cultivation-Social Sciences-College.jsonl,Moral Cultivation-Social Sciences-College,社会科学,思想道德修养,College,较难,299
+Music-Arts & Humanities-Other.jsonl,Music-Arts & Humanities-Other,人文艺术,音乐,Other,较难,300
+Novels-Other-Other.jsonl,Novels-Other-Other,其他,小说学,Other,较难,301
+Operating Systems-Natural Sciences-College.jsonl,Operating Systems-Natural Sciences-College,自然科学,操作系统,College,较难,316
+Outline of Chinese Modern History-Social Sciences-College.jsonl,Outline of Chinese Modern History-Social Sciences-College,社会科学,中国近现代史纲要,College,较难,293
+Pharmacology-Natural Sciences-College.jsonl,Pharmacology-Natural Sciences-College,自然科学,药理学,College,较难,302
+Physics-Natural Sciences-High schoo.jsonl,Physics-Natural Sciences-High schoo,自然科学,物理,High schoo,较难,102
+Physics-Natural Sciences-Junior high school.jsonl,Physics-Natural Sciences-Junior high school,自然科学,物理,Junior high school,较易,299
+Physiology-Natural Sciences-College.jsonl,Physiology-Natural Sciences-College,自然科学,生理学,College,较难,311
+Politics-Social Sciences-High school.jsonl,Politics-Social Sciences-High school,社会科学,政治,High school,中等,308
+Politics-Social Sciences-Junior high school.jsonl,Politics-Social Sciences-Junior high school,社会科学,政治,Junior high school,较易,302
+Principles of Computer Composition-Natural Sciences-College.jsonl,Principles of Computer Composition-Natural Sciences-College,自然科学,计算机组成原理,College,较难,304
+Principles of Pedagogy-Social Sciences-College.jsonl,Principles of Pedagogy-Social Sciences-College,社会科学,教育学原理,College,较难,299
+Probability Theory-Natural Sciences-College.jsonl,Probability Theory-Natural Sciences-College,自然科学,概率论,College,较难,153
+Psychology of Teaching-Social Sciences-College.jsonl,Psychology of Teaching-Social Sciences-College,社会科学,教学心理学,College,较难,254
+Religion-Other-Other.jsonl,Religion-Other-Other,其他,宗教学,Other,较难,129
+Sociology-Social Sciences-College.jsonl,Sociology-Social Sciences-College,社会科学,社会学,College,较难,296
+Stomatology-Natural Sciences-College.jsonl,Stomatology-Natural Sciences-College,自然科学,口腔医学,College,较难,334
+Surgical Sciences-Natural Sciences-College.jsonl,Surgical Sciences-Natural Sciences-College,自然科学,外科学,College,较难,300
